@@ -25,3 +25,21 @@ ContarRegistros =
     WEEKNUM('Hallazgo&Planes_de_Acción'[Fecha_registro])
  </code>
 </pre>
+
+<pre>
+  <code>
+Descripcion_Pregunta_F2 = 
+// Medida para verificar si una columna tiene valores vacíos y asignar un valor por defecto
+    // La función IF evalúa una condición. Si es verdadera, devuelve un valor; si es falsa, devuelve otro.
+    IF(
+        // Condición: verifica si el valor de la columna 'Descripcion_Pregunta' es igual a una cadena vacía ("").
+        'Hallazgo&Planes_de_Acción'[Descripcion_Pregunta] = "", 
+        
+        // Si la condición es verdadera (la columna está vacía), devuelve "Otro" como valor por defecto.
+        "Otro", 
+        
+        // Si la condición es falsa (la columna no está vacía), devuelve el valor original de la columna 'Descripcion_Pregunta'.
+        'Hallazgo&Planes_de_Acción'[Descripcion_Pregunta]
+    )
+ </code>
+</pre>
