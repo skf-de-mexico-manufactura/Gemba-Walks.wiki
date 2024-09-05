@@ -43,3 +43,30 @@ Descripcion_Pregunta_F2 =
     )
  </code>
 </pre>
+
+<pre>
+  <code>
+Fecha Registró F2 = 
+
+// Medida para truncar la parte de la hora en una columna de fecha y hora, conservando solo la fecha
+    // La función TRUNC elimina la parte de la hora en un valor de fecha y hora, 
+    // devolviendo solo la fecha sin la información de la hora.
+    TRUNC('Hallazgo&Planes_de_Acción'[Fecha_registro])
+ </code>
+</pre>
+
+<pre>
+  <code>
+Formato Condicional = 
+// Medida para aplicar formato condicional basado en el valor de 'SPS Planes_de_Acción.Estatus'
+    // La función SWITCH evalúa el valor de la columna 'SPS Planes_de_Acción.Estatus' y devuelve un color específico.
+    // Si el valor coincide con uno de los casos especificados, se devuelve el color correspondiente.
+    // Si no hay coincidencia, se puede devolver un valor por defecto, como blanco.
+    SWITCH(
+        'Hallazgo&Planes_de_Acción'[SPS Planes_de_Acción.Estatus],
+        "Cerrado", "#77DD77",       // Color verde claro para el estatus "Cerrado"
+        "Sin Seguimiento", "#FDFD96", // Color amarillo claro para el estatus "Sin Seguimiento"
+        BLANK()                    // Valor por defecto si no hay coincidencia
+    )
+ </code>
+</pre>
