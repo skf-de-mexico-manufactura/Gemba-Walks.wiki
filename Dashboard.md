@@ -15,6 +15,7 @@ ContarRegistros =
   </code>
 </pre>
 
+## Columna Calculada
 <pre>
   <code>
 # de Semana = 
