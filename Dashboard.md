@@ -71,3 +71,12 @@ Formato Condicional =
     )
  </code>
 </pre>
+
+
+# ver 2
+
+
+![image](https://github.com/user-attachments/assets/cc00a930-e168-4230-8546-f835e48b31cb)
+
+![image](https://github.com/user-attachments/assets/32fb85b1-e953-4ba4-9d9d-d7d29ea8be2e)
+
