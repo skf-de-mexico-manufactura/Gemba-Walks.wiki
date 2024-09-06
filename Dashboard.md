@@ -113,3 +113,35 @@ Acciones Cerradas =
     )
 </code>
 </pre>
+
+## Columnas Calculadas
+
+<pre>
+  <code>
+Estatus Acciones F2 = 
+// Ver 1
+// Cálculo del estatus de las acciones, considerando si están en atraso, cerradas, o si no tienen fecha de compromiso
+
+    // Variable que guarda el valor del estatus actual de la acción
+    VAR Estatus = 'Hallazgo&Planes_de_Acción'[SPS Planes_de_Acción.Estatus]
+
+    // Variable que verifica si la fecha de compromiso está vacía (sin valor)
+    VAR CompromisoVacio = ISBLANK('Hallazgo&Planes_de_Acción'[SPS Planes_de_Acción.Fecha de compromiso])
+
+    // Variable que evalúa si la fecha actual es posterior a la fecha de compromiso
+    // Si es posterior, marca la acción como "En Atrasó", de lo contrario, mantiene el estatus original
+    VAR EnAtraso = IF(TODAY() > 'Hallazgo&Planes_de_Acción'[SPS Planes_de_Acción.Fecha de compromiso], "En Atrasó", Estatus)
+
+    // Devuelve el estatus final basado en las condiciones
+    RETURN
+    // Si el estatus es "Cerrado", devuelve directamente el estatus "Cerrado"
+    IF(Estatus = "Cerrado", Estatus, 
+
+        // Si la fecha de compromiso está vacía, devuelve el estatus original
+        IF(CompromisoVacio, Estatus, 
+        
+        // Si la acción está en atraso, devuelve "En Atrasó", de lo contrario, el estatus original
+        EnAtraso)
+    )
+</code>
+</pre>
