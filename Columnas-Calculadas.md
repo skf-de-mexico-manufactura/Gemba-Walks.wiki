@@ -24,9 +24,25 @@ Preguntas programadas Realizadas =
     ) 
 </pre>
 
-## Ver 2
+## Ver 1
 
 <pre>
   <code>
-x
+% De Cumplimiento = 
+// Ver 1
+// Cálculo del porcentaje de cumplimiento para un equipo y una semana específicos
+
+    // La función CALCULATE se utiliza para cambiar el contexto de cálculo, aplicando un filtro específico
+    CALCULATE(
+        // AVERAGE calcula el promedio de la columna 'Cumplimiento' de la tabla 'SPS Gemba_Walks_Lista_Preguntas_Pivot'
+        AVERAGE('SPS Gemba_Walks_Lista_Preguntas_Pivot'[Cumplimiento]), 
+        
+        // La función FILTER aplica un filtro a la tabla 'SPS Gemba_Walks_Lista_Preguntas_Pivot'
+        FILTER(
+            'SPS Gemba_Walks_Lista_Preguntas_Pivot', 
+            
+            // El filtro compara el valor de la columna 'Semana&Equipo' con el valor correspondiente en la tabla 'Programacion'
+            'SPS Gemba_Walks_Lista_Preguntas_Pivot'[Semana&Equipo] = 'Programacion'[Semana&Equipo]
+        )
+    )
 </pre>
