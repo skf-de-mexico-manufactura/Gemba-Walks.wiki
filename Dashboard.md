@@ -198,3 +198,15 @@ Semana&Equipo =
     )
 </code>
 </pre>
+
+
+<pre>
+  <code>
+id_Pregunta&Equipo&Semana = 
+// Ver 1
+// Se crea una concatenacion para crear un id unico en funcion de las siguentes columnas
+'SPS Gemba_Walks_Lista_Preguntas_Pivot'[Id_Pregunta]&"-"&
+'SPS Gemba_Walks_Lista_Preguntas_Pivot'[Valor]&"-"&
+'SPS Gemba_Walks_Lista_Preguntas_Pivot'[Semana]
+</code>
+</pre>
