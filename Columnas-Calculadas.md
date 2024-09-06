@@ -23,3 +23,10 @@ Preguntas programadas Realizadas =
         0
     ) 
 </pre>
+
+## Ver 2
+
+<pre>
+  <code>
+x
+</pre>
