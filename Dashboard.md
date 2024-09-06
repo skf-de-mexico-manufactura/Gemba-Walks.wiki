@@ -80,3 +80,36 @@ Formato Condicional =
 
 ![image](https://github.com/user-attachments/assets/32fb85b1-e953-4ba4-9d9d-d7d29ea8be2e)
 
+## Medidas DAX
+
+<pre>
+  <code>
+Acciones Cerradas = 
+// V1
+// Medida para contar el número de acciones que están en estado "Cerrado" en la tabla 'Hallazgo&Planes_de_Acción'
+    // La función CALCULATE cambia el contexto de la medida aplicando los filtros especificados
+    CALCULATE(
+        // COUNTA cuenta el número de valores no vacíos en la columna 'Id' de la tabla 'Hallazgo&Planes_de_Acción'
+        COUNTA('Hallazgo&Planes_de_Acción'[Id]), 
+        
+        // Condición que filtra solo las filas donde el valor de 'SPS Planes_de_Acción.Estatus' es "Cerrado"
+        'Hallazgo&Planes_de_Acción'[SPS Planes_de_Acción.Estatus] = "Cerrado"
+    )
+</code>
+</pre>
+
+<pre>
+  <code>
+% de Cierre = 
+// Ver 1
+// Medida para calcular el porcentaje de acciones cerradas
+    // La función DIVIDE se utiliza para realizar una división segura, evitando errores por división entre cero
+    DIVIDE(
+        // Primer argumento: Número de acciones cerradas, tomado de la medida 'Acciones Cerradas'
+        'Medidas DAX'[Acciones Cerradas], 
+        
+        // Segundo argumento: Total de registros, tomado de la medida 'ContarRegistros'
+        'Medidas DAX'[ContarRegistros]
+    )
+</code>
+</pre>
