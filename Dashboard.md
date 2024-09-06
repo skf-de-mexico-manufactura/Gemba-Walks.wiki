@@ -145,3 +145,32 @@ Estatus Acciones F2 =
     )
 </code>
 </pre>
+
+<pre>
+  <code>
+# de Semana = 
+// Ver 1
+// Cálculo del número de semana basado en la fecha de realización
+
+    // La función WEEKNUM devuelve el número de semana de una fecha específica
+    // En este caso, está calculando el número de semana correspondiente a la columna 'Fecha de realización'
+    WEEKNUM(Programacion[Fecha de realización])
+</code>
+</pre>
+
+<pre>
+  <code>
+Semana&Equipo = 
+    // Concatenación de la cadena "wk" (para indicar semana), el número de semana, y el nombre del equipo
+    "wk" & 
+    
+    // La función WEEKNUM devuelve el número de semana de la fecha proporcionada en la columna 'Fecha de realización'
+    WEEKNUM(Programacion[Fecha de realización]) & 
+    
+    // Se agrega un guion como separador entre el número de semana y el nombre del equipo
+    "-" & 
+    
+    // Concatenación del nombre del equipo almacenado en la columna 'Equipo' de la tabla 'Programacion'
+    Programacion[Equipo]
+</code>
+</pre>
