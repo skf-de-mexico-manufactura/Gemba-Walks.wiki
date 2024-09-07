@@ -1,3 +1,3 @@
 
 
-[Preguntas Programadas](https://github.com/skf-de-mexico-manufactura/Gemba-Walks/wiki/Columna-Calculadas#preguntas-programadas)
+[Preguntas Programadas](https://github.com/skf-de-mexico-manufactura/Gemba-Walks/wiki/Columnas-Calculadas#preguntas-programadas-realizadas)
