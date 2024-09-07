@@ -1,3 +1,26 @@
+# Filtro Canal
+## Ver 1
+
+<pre>
+  <code>
+Filtro Canal =
+// Ver 1 6 de Septiembre 2024
+// Cálculo de la cantidad de registros en la tabla 'Programacion' que coinciden con un canal específico, con el proposito de filtar los datos de 'MFG Channels'[Id] que tienen relacion con 'Programacion'[Canal] 
+    // La función CALCULATE cambia el contexto de cálculo para aplicar el filtro definido
+    CALCULATE(
+        // COUNTA cuenta el número de registros no vacíos en la columna 'Id' de la tabla 'Programacion'
+        COUNTA('Programacion'[Id]), 
+
+        // La función FILTER se utiliza para filtrar las filas de la tabla 'Programacion'
+        FILTER(
+            'Programacion', 
+            
+            // La condición de filtro: selecciona solo las filas donde el valor de 'Canal' en 'Programacion' coincida con 'Id' en la tabla 'MFG Channels'
+            'Programacion'[Canal] = 'MFG Channels'[Id]
+        )
+    )
+</pre>
+
 # Preguntas programadas Realizadas
 ## Ver 2
 <pre>
