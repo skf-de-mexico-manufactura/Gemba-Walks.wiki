@@ -1,8 +1,9 @@
 # ver 2
 
-
+Se elimina dos elementos, ver imagen.
 ![image](https://github.com/user-attachments/assets/cc00a930-e168-4230-8546-f835e48b31cb)
 
+Se agrega los siguientes elementos, ver imagen
 ![image](https://github.com/user-attachments/assets/32fb85b1-e953-4ba4-9d9d-d7d29ea8be2e)
 
 ## Medidas DAX
