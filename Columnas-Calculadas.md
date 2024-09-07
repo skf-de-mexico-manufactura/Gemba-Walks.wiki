@@ -1,3 +1,27 @@
+# Filtro Semana
+## Ver 1
+
+<pre>
+  <code>
+Filtro Semana = 
+// Ver 1 6 de Septiembre 2024
+// Cálculo de la cantidad de registros en la tabla 'Programacion' que coinciden con una semana específica, con el proposito de filtar los datos de 'HR Calendar'[Week] que tienen relacion con 'Programacion'[# de Semana] 
+    // La función CALCULATE cambia el contexto de cálculo para aplicar el filtro definido
+    CALCULATE(
+        // COUNTA cuenta el número de registros no vacíos en la columna 'Id' de la tabla 'Programacion'
+        COUNTA('Programacion'[Id]), 
+
+        // La función FILTER se utiliza para filtrar las filas de la tabla 'Programacion'
+        FILTER(
+            'Programacion', 
+            
+            // La condición de filtro: selecciona solo las filas donde el valor de 'Programacion'[# de Semana] coincida con 'HR Calendar'[Week]
+            'Programacion'[# de Semana] = 'HR Calendar'[Week]
+        )
+    )
+</pre>
+
+
 # Filtro Canal
 ## Ver 1
 
