@@ -1,5 +1,5 @@
-# Contar preguntas del tipo "Otros"
-
+# Programación
+## Contar preguntas del tipo "Otros"
 <pre>
   <code>
 COUNT(
