@@ -1,0 +1,1 @@
+# Contar preguntas del tipo "Otros"
