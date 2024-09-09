@@ -19,3 +19,9 @@ Antes
   <code>
 AVERAGE(SELECT(SPS.Gemba_Walks_Lista_Preguntas_Pivot[% de Cumplimiento],([Filtro2]=[V_Semana &Equipo])))
 </pre>
+
+Ahora
+<pre>
+  <code>
+Pega tu código 
+</pre>
