@@ -23,5 +23,5 @@ AVERAGE(SELECT(SPS.Gemba_Walks_Lista_Preguntas_Pivot[% de Cumplimiento],([Filtro
 Ahora
 <pre>
   <code>
-Pega tu código 
+[V_Total_Preguntas_Realizadas]*1.00/[V_Preguntas_Programadas_+_Preguntas_Otros] 
 </pre>
