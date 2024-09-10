@@ -13,14 +13,13 @@ COUNT(
 </pre>
 
 ## % de Cumplimiento
-### V2
-Antes
+### V1
 <pre>
   <code>
 AVERAGE(SELECT(SPS.Gemba_Walks_Lista_Preguntas_Pivot[% de Cumplimiento],([Filtro2]=[V_Semana &Equipo])))
 </pre>
 
-Ahora
+### V3
 <pre>
   <code>
 [V_Total_Preguntas_Realizadas]*1.00/[V_Preguntas_Programadas_+_Preguntas_Otros] 
