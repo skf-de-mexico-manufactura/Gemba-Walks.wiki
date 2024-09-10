@@ -12,7 +12,7 @@ COUNT(
 )
 </pre>
 
-## 
+## % de Cumplimiento
 ### V2
 Antes
 <pre>
